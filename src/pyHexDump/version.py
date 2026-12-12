@@ -29,7 +29,7 @@ import importlib.metadata as meta
 from email.utils import parseaddr
 import os
 import sys
-import toml
+import tomllib
 
 ################################################################################
 # Variables
@@ -101,7 +101,8 @@ def init_from_toml() -> tuple[str, str, str, str, str]:
     """
 
     toml_file = resource_path("pyproject.toml")
-    data = toml.load(toml_file)
+    with open(toml_file, "rb") as toml_stream:
+        data = tomllib.load(toml_stream)
 
     return \
         data["project"]["version"],\

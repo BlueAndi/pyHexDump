@@ -759,7 +759,6 @@ Used 3rd party libraries which are not part of the standard Python package:
 | ------- | ----------- | ------- |
 | [intelhex](https://github.com/python-intelhex/intelhex) | Reading files in IntelHex format | BSD-3 License |
 | [Mako](https://www.makotemplates.org/) | Template engine | MIT License |
-| [toml](https://github.com/uiri/toml) | Parsing [TOML](https://en.wikipedia.org/wiki/TOML) | MIT License |
 
 ## Issues, Ideas And Bugs
 

@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools", "setuptools-scm", "wheel", "toml"]
+requires = ["setuptools", "setuptools-scm", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,15 +7,14 @@ name = "pyHexDump"
 version = "1.4.0"
 description = "A CLI tool to dump data from e.g. intel hex files and is able to generate reports."
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 authors = [
     { name = "Andreas Merkle", email = "web@blue-andi.de" }
 ]
-license = {text = "MIT License"}
+license = "MIT"
+license-files = ["LICENSE"]
 classifiers = [
-    "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
-    "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
@@ -23,20 +22,19 @@ classifiers = [
 ]
 dependencies = [
     "intelhex>=2.3.0",
-    "Mako>=1.4.3",
-    "toml>=0.10.2"
+    "Mako>=1.4.3"
 ]
 
 [project.optional-dependencies]
 test = [
-  "pytest > 8.3.3",
-  "pytest-cov >= 6.0.0",
-  "pylint == 3.2.7"
+  "pytest >= 9.2.0",
+  "pytest-cov >= 7.1.0",
+  "pylint == 4.2.0"
 ]
 dev = [
-  "pytest > 8.3.3",
-  "pytest-cov >= 6.0.0",
-  "pylint == 3.2.7"
+  "pytest >= 9.2.0",
+  "pytest-cov >= 7.1.0",
+  "pylint == 4.2.0"
 ]
 
 [project.urls]
@@ -59,7 +57,6 @@ pyHexDump = ["pyproject.toml"]
 package-dir = {"" = "src"}
 include-package-data = true
 zip-safe = false
-license-files = ["LICENSE"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

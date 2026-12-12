@@ -50,7 +50,7 @@ _CMD_NAME = "checksum"
 # Functions
 ################################################################################
 
-# pylint: disable=too-many-arguments, too-many-locals
+# pylint: disable=too-many-arguments, too-many-positional-arguments, too-many-locals
 def calc_checksum(
     binary_data: IntelHex,
     binary_data_endianess: str,
@@ -134,7 +134,7 @@ def calc_checksum(
 
     return crc
 
-# pylint: disable=too-many-arguments
+# pylint: disable=too-many-arguments, too-many-positional-arguments
 def _cmd_checksum(
     binary_file: str,
     binary_data_endianess: str,
