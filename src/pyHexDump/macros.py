@@ -344,7 +344,7 @@ def _read_string(addr: int, encoding: str = "utf-8", max_length: int = 256) -> s
 
     raise ValueError(f"String at address {addr:#x} is not terminated within {max_length} bytes.")
 
-# pylint: disable=too-many-arguments
+# pylint: disable=too-many-arguments, too-many-positional-arguments
 def _calc_checksum(
     binary_data_endianess: str,
     start_address: int,
